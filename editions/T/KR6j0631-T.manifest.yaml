@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0631/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0631/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說滅除五逆罪大陀羅尼經
+  identifiers:
+    krp: KR6j0631
+    cbeta: T21n1399
+    cbeta_old_id: T21n1399
+    authorityid: CA0002249
+    json_key: T1399
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1399.xml
+    old_id: T21n1399
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0631_000-T.yaml, hash: 'sha256:2736312dcd16c07ee1e8ba04ce7179652d269c9ec08ef63649dba5a4bd141ff3'}
+  - {seq: 1, filename: KR6j0631_001-T.yaml, hash: 'sha256:c96abe5da198d7431f78177b4d9d37445dc9b192def5896df8843457ec46a730'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0631_000-T.markers.yaml, hash: 'sha256:e4231bda1f9f25a309e3749948fe89fce762de1e571b6ef45d012fa0e21cc19d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0631_001-T.markers.yaml, hash: 'sha256:f13f3796b583fe0e1675a43bf68e95169771e6504b9ae98c51f9f593710b1eef'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0631_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 360
+  label: 佛說滅除五逆罪大陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:1ddd6a754a9cf53713c0875fa82fb45d436e86ebac88d748cf3f6b1b8ee541e1

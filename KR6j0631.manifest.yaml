@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0631/v1
+canonical_location: https://kanripo.org/bkk/KR6j0631/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說滅除五逆罪大陀羅尼經
+  identifiers:
+    alt_id:
+    - T21n1399
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1399.xml
+    old_id: T21n1399
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0631_000.yaml, hash: 'sha256:2736312dcd16c07ee1e8ba04ce7179652d269c9ec08ef63649dba5a4bd141ff3'}
+  - {seq: 1, filename: KR6j0631_001.yaml, hash: 'sha256:fc633ebf20a54a3e822c06ef7c7dd641c0da04e205a958a5628a901820ff1371'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0631_001.markers.yaml, hash: 'sha256:8a8ad64a68d7a5d98d8c09794765339940aec9c680f772d78ed4e1e0ef427161'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0631_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 360
+  label: 佛說滅除五逆罪大陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:9fdb72c050387f5e73e0bce43fa1ae422694832d5feea31bdd68e9134dfe8a04
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

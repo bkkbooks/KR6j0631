@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0631/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說滅除五逆罪大陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1399.xml
+    old_id: T21n1399
+hash: sha256:2736312dcd16c07ee1e8ba04ce7179652d269c9ec08ef63649dba5a4bd141ff3
