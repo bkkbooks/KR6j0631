@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0631_000.yaml, hash: 'sha256:2736312dcd16c07ee1e8ba04ce7179652d269c9ec08ef63649dba5a4bd141ff3'}
-  - {seq: 1, filename: KR6j0631_001.yaml, hash: 'sha256:fc633ebf20a54a3e822c06ef7c7dd641c0da04e205a958a5628a901820ff1371'}
+  - {seq: 1, filename: KR6j0631_001.yaml, hash: 'sha256:c96abe5da198d7431f78177b4d9d37445dc9b192def5896df8843457ec46a730'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0631_001.markers.yaml, hash: 'sha256:8a8ad64a68d7a5d98d8c09794765339940aec9c680f772d78ed4e1e0ef427161'}
+  - {seq: 0, role: markers, filename: assets/KR6j0631_000.markers.yaml, hash: 'sha256:6756561fb4f1cbc0a9498c6c73bac9b74fe3895668aab3989f2358d60e688ddd'}
+  - {seq: 1, role: markers, filename: assets/KR6j0631_001.markers.yaml, hash: 'sha256:7d2a656e3e0116f38825ef5f6f2bb2c91f0f28dce4171c06100c353c89141f6d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說滅除五逆罪大陀羅尼經
   type: juan
   level: 1
-hash: sha256:9fdb72c050387f5e73e0bce43fa1ae422694832d5feea31bdd68e9134dfe8a04
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5c9056a5ef78c122f93ab6e96d3e9fd924e45ea42bf1571d39c52ec20c8f2dbd
